@@ -17,7 +17,7 @@
     "esbuild": "^0.24.0",
     "@pokit/core": "^1.0.2",
     "@pokit/terminal": "^1.0.2",
-    "pokit": "^0.5.1",
+    "pokit": "^0.5.2",
     "pok-plugins": "github:djgrant/pok-plugins"
   }
 }
