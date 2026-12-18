@@ -17,7 +17,7 @@
     "README.md"
   ],
   "scripts": {
-    "test": "node --test"
+    "test": "pnpm --filter @djgrant/classy-core build && node --test"
   },
   "dependencies": {
     "@djgrant/classy-core": "workspace:^"

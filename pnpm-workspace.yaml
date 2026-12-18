@@ -2,6 +2,7 @@ packages:
   - "packages/*"
   - "demo"
 allowBuilds:
+  esbuild: true
   # Optional native accelerator for msgpackr; the pure-JS fallback is used instead.
   msgpackr-extract: false
 minimumReleaseAgeExclude:
