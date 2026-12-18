@@ -14,6 +14,10 @@ export default defineConfig({
   pmScripts: true,
   plugins: [
     release({
+      // `pok changeset` records changes and `pok version` consumes them.
+      // React and Foldkit bundle core's source without depending on the package,
+      // so a changeset for core has to list them too for them to be released.
+      changesets: true,
       packages: {
         core: pkg("core", "pnpm --filter @djgrant/classy-core build"),
         react: pkg("react", "pnpm --filter @djgrant/classy-react build"),

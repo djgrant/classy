@@ -20,7 +20,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@djgrant/classy-core": "^1.2.1"
+    "@djgrant/classy-core": "workspace:^"
   },
   "peerDependencies": {
     "solid-js": ">=1.9.0"

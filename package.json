@@ -14,10 +14,11 @@
     "test": "npm run test:core && npm run test:react && npm run test:foldkit && npm run test:solid"
   },
   "devDependencies": {
-    "esbuild": "^0.24.0",
+    "@changesets/cli": "^2.31.1",
     "@pokit/core": "^1.0.2",
     "@pokit/terminal": "^1.0.2",
-    "pokit": "^0.5.2",
-    "pok-plugins": "github:djgrant/pok-plugins"
+    "esbuild": "^0.24.0",
+    "pok-plugins": "github:djgrant/pok-plugins",
+    "pokit": "^0.5.2"
   }
 }
